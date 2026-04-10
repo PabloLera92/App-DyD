@@ -1,0 +1,28 @@
+{
+  "login": {
+    "title": "Dungeons & Dragons",
+    "subtitle": "Character Management System",
+    "player": "Enter as Player",
+    "playerDesc": "Manage your characters and join sessions",
+    "master": "Enter as Dungeon Master",
+    "masterDesc": "Create and manage campaigns",
+    "continue": "Continue",
+    "footer": "Select your role to begin your adventure"
+  },
+  "hub": {
+    "title": "Player Hub",
+    "subtitle": "Manage your characters",
+    "join": "Join Session",
+    "create": "Create Character",
+    "createDesc": "Begin a new adventure",
+    "lastPlayed": "Last played {{time}}",
+    "sessionId": "Session ID",
+    "enterCode": "Enter 6-digit code"
+  },
+  "common": {
+    "back": "Back",
+    "dark": "Dark mode",
+    "light": "Light mode",
+    "language": "Language"
+  }
+}

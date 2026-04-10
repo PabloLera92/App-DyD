@@ -1,0 +1,28 @@
+{
+  "login": {
+    "title": "Calabozos y Dragones",
+    "subtitle": "Sistema de Gestión de Personajes",
+    "player": "Entrar como Jugador",
+    "playerDesc": "Gestiona tus personajes y únete a sesiones",
+    "master": "Entrar como Maestro de Mazmorras",
+    "masterDesc": "Crea y gestiona campañas",
+    "continue": "Continuar",
+    "footer": "Selecciona tu rol para comenzar tu aventura"
+  },
+  "hub": {
+    "title": "Centro de Jugadores",
+    "subtitle": "Gestiona tus personajes",
+    "join": "Unirse a Sesión",
+    "create": "Crear Personaje",
+    "createDesc": "Comienza una nueva aventura",
+    "lastPlayed": "Última vez jugado {{time}}",
+    "sessionId": "ID de Sesión",
+    "enterCode": "Introduce código de 6 dígitos"
+  },
+  "common": {
+    "back": "Volver",
+    "dark": "Modo oscuro",
+    "light": "Modo claro",
+    "language": "Idioma"
+  }
+}
